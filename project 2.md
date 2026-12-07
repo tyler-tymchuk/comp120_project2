@@ -1,6 +1,8 @@
 # comp120_project2
 COMP 120 Project 2 – Arduino Simon Says Memory Game. 
 
+partnered with Atilla and Saular
+
 Our arduino Simon says memory game built with the arduino uno has players observing flashing lights then inputting the order that the lights flashed in correct order with the sequence of lights getting longer and longer each time. This is done using two LED's a randomly ordered on/off sequence and two button to repeat the sequence. A piezo speaker provides audio feedback for round success, failure, start, and end of the game. 
 
 
